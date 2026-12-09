@@ -1,0 +1,13 @@
+# Compatibility ranges, not an exact reproduction lockfile. Python 3.11 recommended.
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+torch>=2.2,<3
+transformers>=4.40,<5
+sentencepiece>=0.2,<1
+rdkit>=2024.3,<2027
+shap>=0.45,<1
+jupyterlab>=4,<5
+nbformat>=5.10,<6
